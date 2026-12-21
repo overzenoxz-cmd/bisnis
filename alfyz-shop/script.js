@@ -1,6 +1,6 @@
 // ALFYZ — konfigurasi sederhana
 // Isi nomor WhatsApp admin dengan format internasional tanpa tanda +, contoh: 6281234567890.
-const ADMIN_WHATSAPP = "628XXXXXXXXXX";
+const ADMIN_WHATSAPP = "6287739753513";
 
 const products = {
   skin:   { name: "Skin Minecraft", price: 15000, hourly: false },
